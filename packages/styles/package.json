@@ -1,0 +1,14 @@
+{
+  "name": "@workspace/styles",
+  "private": true,
+  "version": "0.1.0",
+  "style": "src/index.scss",
+  "exports": {
+    ".": "./src/index.scss",
+    "./tokens": "./src/tokens.scss",
+    "./components": "./src/components.scss"
+  },
+  "files": [
+    "src"
+  ]
+}

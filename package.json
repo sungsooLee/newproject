@@ -1,0 +1,23 @@
+{
+  "name": "scss-html-vue-react-workspace",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "packageManager": "pnpm@10.10.0",
+  "scripts": {
+    "dev": "pnpm dev:html",
+    "dev:all": "pnpm --stream --parallel --filter @workspace/html --filter @workspace/vue-nuxt --filter @workspace/react-next --filter @workspace/guide run dev",
+    "dev:html": "pnpm --filter @workspace/html dev",
+    "dev:vue": "pnpm --filter @workspace/vue-nuxt dev",
+    "dev:react": "pnpm --filter @workspace/react-next dev",
+    "dev:guide": "pnpm --filter @workspace/guide dev",
+    "build": "pnpm -r build",
+    "build:html": "pnpm --filter @workspace/html build",
+    "build:vue": "pnpm --filter @workspace/vue-nuxt build",
+    "build:react": "pnpm --filter @workspace/react-next build",
+    "build:guide": "pnpm --filter @workspace/guide build"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.3"
+  }
+}

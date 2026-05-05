@@ -1,0 +1,31 @@
+@use "tokens" as *;
+@use "mixins" as *;
+
+.app-shell {
+  min-height: 100vh;
+  padding-block: 32px;
+}
+
+.app-container {
+  @include container;
+}
+
+.stack {
+  display: grid;
+  gap: 16px;
+}
+
+.cluster {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+}
+
+.panel {
+  border: 1px solid $color-line;
+  border-radius: $radius-md;
+  padding: 20px;
+  background: $color-surface;
+  box-shadow: $shadow-sm;
+}

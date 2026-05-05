@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HTML SCSS Workspace</title>
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="sample-page">
+        <nav class="sample-nav" aria-label="Workspace">
+          <strong>New Project</strong>
+          <div class="cluster">
+            <a href="#tokens">Tokens</a>
+            <a href="#components">Components</a>
+            <a href="#workflow">Workflow</a>
+          </div>
+        </nav>
+
+        <header class="sample-hero">
+          <div class="sample-hero__copy">
+            <span class="c-badge">HTML + Vite + Shared SCSS</span>
+            <h1>공통 스타일을 한 번 수정하고 모든 환경에 바로 반영합니다.</h1>
+            <p>
+              HTML, Nuxt, Next 앱이 같은 SCSS 토큰과 컴포넌트 클래스를 바라보는
+              프론트엔드 작업 공간입니다.
+            </p>
+            <div class="cluster">
+              <a class="c-button" href="#components">컴포넌트 보기</a>
+              <a class="c-button c-button--ghost" href="#tokens">토큰 확인</a>
+            </div>
+          </div>
+
+          <aside class="sample-preview panel" aria-label="Shared style preview">
+            <div class="sample-preview__top">
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+            <div class="sample-preview__body">
+              <div class="sample-preview__metric">
+                <span>Shared SCSS</span>
+                <strong>Live</strong>
+              </div>
+              <div class="sample-bars" aria-hidden="true">
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+            </div>
+          </aside>
+        </header>
+
+        <section class="sample-grid" id="tokens" aria-label="Design tokens">
+          <article class="panel sample-stat">
+            <span>HTML</span>
+            <strong>8080</strong>
+          </article>
+          <article class="panel sample-stat">
+            <span>Vue / Nuxt</span>
+            <strong>7000</strong>
+          </article>
+          <article class="panel sample-stat">
+            <span>React / Next</span>
+            <strong>8000</strong>
+          </article>
+        </section>
+
+        <section class="sample-workspace">
+          <article class="panel stack" id="components">
+            <div class="sample-section-title">
+              <span class="c-badge">Components</span>
+              <h2>공통 컴포넌트 스타일</h2>
+              <p><code>packages/styles/src/_components.scss</code>를 수정하면 버튼과 폼 스타일이 같이 바뀝니다.</p>
+          </div>
+          <div class="cluster">
+            <button class="btn primary md">Primary Action</button>
+            <button class="btn secondary md">Secondary</button>
+          </div>
+            <label class="sample-field">
+              <span>Project name</span>
+              <input class="c-input" value="newproject workspace" aria-label="Project name" />
+            </label>
+          </article>
+
+          <article class="panel stack" id="workflow">
+            <div class="sample-section-title">
+              <span class="c-badge">Workflow</span>
+              <h2>개발 서버</h2>
+            </div>
+            <div class="sample-command">
+              <span>HTML</span>
+              <code>pnpm dev:html</code>
+            </div>
+            <div class="sample-command">
+              <span>Vue</span>
+              <code>pnpm dev:vue</code>
+            </div>
+            <div class="sample-command">
+              <span>React</span>
+              <code>pnpm dev:react</code>
+            </div>
+          </article>
+        </section>
+      </section>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

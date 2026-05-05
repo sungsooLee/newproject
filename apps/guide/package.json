@@ -1,0 +1,19 @@
+{
+  "name": "@workspace/guide",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0 --port 9000",
+    "dev:guide": "pnpm dev",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0 --port 9000"
+  },
+  "dependencies": {
+    "@workspace/styles": "workspace:*"
+  },
+  "devDependencies": {
+    "sass": "^1.87.0",
+    "vite": "^6.3.5"
+  }
+}

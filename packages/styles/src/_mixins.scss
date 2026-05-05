@@ -1,0 +1,9 @@
+@mixin focus-ring {
+  outline: 2px solid rgba(37, 99, 235, 0.32);
+  outline-offset: 2px;
+}
+
+@mixin container {
+  width: min(1120px, calc(100% - 32px));
+  margin-inline: auto;
+}

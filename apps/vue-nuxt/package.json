@@ -1,0 +1,23 @@
+{
+  "name": "@workspace/vue-nuxt",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "nuxt dev --host 0.0.0.0 --port 7000",
+    "dev:vue": "pnpm dev",
+    "build": "nuxt build",
+    "preview": "nuxt preview --host 0.0.0.0 --port 7000"
+  },
+  "dependencies": {
+    "@workspace/styles": "workspace:*",
+    "nuxt": "^3.17.1",
+    "vue": "^3.5.13",
+    "vue-router": "^4.5.1"
+  },
+  "devDependencies": {
+    "sass": "^1.87.0",
+    "typescript": "^5.8.3",
+    "vue-tsc": "^2.2.10"
+  }
+}

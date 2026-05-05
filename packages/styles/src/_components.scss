@@ -1,0 +1,126 @@
+@use "tokens" as *;
+@use "mixins" as *;
+
+.c-button {
+  display: inline-flex;
+  min-height: 40px;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border: 1px solid transparent;
+  border-radius: $radius-md;
+  padding: 0 14px;
+  color: #fff;
+  font-weight: 700;
+  text-decoration: none;
+  background: $color-brand;
+  cursor: pointer;
+  transition: background-color 160ms ease, border-color 160ms ease, color 160ms ease;
+
+  &:hover {
+    background: $color-brand-dark;
+  }
+
+  &:focus-visible {
+    @include focus-ring;
+  }
+}
+
+.c-button--ghost {
+  border-color: $color-line;
+  color: $color-ink;
+  background: $color-surface;
+
+  &:hover {
+    border-color: $color-brand;
+    color: $color-brand;
+    background: $color-surface;
+  }
+}
+
+.c-badge {
+  display: inline-flex;
+  min-height: 24px;
+  align-items: center;
+  border-radius: 999px;
+  padding-inline: 10px;
+  color: $color-brand-dark;
+  font-size: 13px;
+  font-weight: 700;
+  background: rgba(37, 99, 235, 0.1);
+}
+
+.c-input {
+  width: 100%;
+  min-height: 42px;
+  border: 1px solid $color-line;
+  border-radius: $radius-md;
+  padding: 0 12px;
+  color: $color-ink;
+  background: $color-surface;
+
+  &:focus {
+    @include focus-ring;
+    border-color: $color-brand;
+  }
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid transparent;
+  border-radius: $radius-md;
+  font-weight: 800;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 160ms ease, color 160ms ease, border-color 160ms ease;
+
+  &:focus-visible {
+    @include focus-ring;
+  }
+}
+
+.btn.primary {
+  color: #ffffff;
+  background: $color-brand;
+
+  &:hover {
+    background: $color-brand-dark;
+  }
+}
+
+.btn.secondary {
+  border-color: $color-line;
+  color: $color-ink;
+  background: $color-surface;
+
+  &:hover {
+    border-color: $color-brand;
+    color: $color-brand;
+  }
+}
+
+.btn.xs {
+  min-height: 30px;
+  padding-inline: 10px;
+  font-size: 12px;
+}
+
+.btn.sm {
+  min-height: 36px;
+  padding-inline: 12px;
+  font-size: 14px;
+}
+
+.btn.md {
+  min-height: 42px;
+  padding-inline: 16px;
+  font-size: 15px;
+}
+
+.btn.lg {
+  min-height: 50px;
+  padding-inline: 20px;
+  font-size: 16px;
+}
